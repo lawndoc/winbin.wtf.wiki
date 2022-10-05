@@ -10,7 +10,7 @@ On an Ubuntu-based computer, you can install ruby and bundle with:
 sudo apt update && sudo apt install ruby ruby-bundler
 ```
 
-Next, clone this repo and `cd` into the `docs` directory.
+Next, clone this repo and `cd` into the `docs` directory:
 
 ```
 git clone https://github.com/lawndoc/winbin.wtf
@@ -25,7 +25,11 @@ bundle install
 
 ### Serving the website locally
 
-To build and serve winbin.wtf, make sure you are in the `docs` directory and run `bundle exec jekyll serve`.
+To build and serve winbin.wtf, make sure you are in the `docs` directory and run:
+
+```
+bundle exec jekyll serve
+```
 
 ---
 
