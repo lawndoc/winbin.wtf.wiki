@@ -4,7 +4,24 @@ You can serve winbin.wtf locally on your own computer, and see changes in real t
 
 ### Installing Jekyll
 
-On an Ubuntu-based computer, you can install jekyll with `sudo apt update && sudo apt install jekyll`. This should install ruby and all other dependencies required to serve the website.
+On an Ubuntu-based computer, you can install ruby and bundle with:
+
+```
+sudo apt update && sudo apt install ruby ruby-bundler
+```
+
+Next, clone this repo and `cd` into the `docs` directory.
+
+```
+git clone https://github.com/lawndoc/winbin.wtf
+cd winbin.wtf/docs
+```
+
+Install Jekyll and other required Gems:
+
+```
+bundle install
+```
 
 ### Serving the website locally
 
