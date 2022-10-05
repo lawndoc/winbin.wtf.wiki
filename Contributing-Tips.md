@@ -25,7 +25,7 @@ bundle install
 
 ### Serving the website locally
 
-To build and serve winbin.wtf, just `cd` into the `docs` directory and run `jekyll serve`.
+To build and serve winbin.wtf, make sure you are in the `docs` directory and run `bundle exec jekyll serve`.
 
 ---
 
